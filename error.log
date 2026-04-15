@@ -1,0 +1,216 @@
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_spec" in StageModelPreset has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_spec" in ObjectDetectionStagePreset has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_spec" in ImageClassificationStagePreset has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in KserveV2OptionsMixin has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_version" in KserveV2OptionsMixin has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_path" in LayoutModelConfig has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_filename" in OnnxRuntimeObjectDetectionEngineOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in ApiKserveV2ObjectDetectionEngineOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_version" in ApiKserveV2ObjectDetectionEngineOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_spec" in DocumentPictureClassifierOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in KserveV2OcrOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_version" in KserveV2OcrOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_spec" in PictureDescriptionVlmEngineOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_spec" in VlmConvertOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_spec" in CodeFormulaVlmOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_filename" in OnnxRuntimeImageClassificationEngineOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_name" in ApiKserveV2ImageClassificationEngineOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_version" in ApiKserveV2ImageClassificationEngineOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_spec" in LayoutOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/pydantic/_internal/_fields.py:132: UserWarning: Field "model_spec" in LayoutObjectDetectionOptions has conflict with protected namespace "model_".
+
+You may be able to resolve this warning by setting `model_config['protected_namespaces'] = ()`.
+  warnings.warn(
+/home/victoria/miniconda3/envs/poster_env/lib/python3.10/runpy.py:126: RuntimeWarning: 'PosterAgent.new_pipeline' found in sys.modules after import of package 'PosterAgent', but prior to execution of 'PosterAgent.new_pipeline'; this may result in unpredictable behaviour
+  warn(RuntimeWarning(msg))
+[32m[INFO] 2026-04-11 10:21:46,638 [RapidOCR] base.py:22: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-04-11 10:21:46,655 [RapidOCR] download_file.py:60: File exists and is valid: /home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/rapidocr/models/ch_PP-OCRv4_det_mobile.onnx[0m
+[32m[INFO] 2026-04-11 10:21:46,656 [RapidOCR] main.py:57: Using /home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/rapidocr/models/ch_PP-OCRv4_det_mobile.onnx[0m
+[32m[INFO] 2026-04-11 10:21:46,772 [RapidOCR] base.py:22: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-04-11 10:21:46,773 [RapidOCR] download_file.py:60: File exists and is valid: /home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-04-11 10:21:46,773 [RapidOCR] main.py:57: Using /home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/rapidocr/models/ch_ppocr_mobile_v2.0_cls_mobile.onnx[0m
+[32m[INFO] 2026-04-11 10:21:46,812 [RapidOCR] base.py:22: Using engine_name: onnxruntime[0m
+[32m[INFO] 2026-04-11 10:21:46,830 [RapidOCR] download_file.py:60: File exists and is valid: /home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/rapidocr/models/ch_PP-OCRv4_rec_mobile.onnx[0m
+[32m[INFO] 2026-04-11 10:21:46,830 [RapidOCR] main.py:57: Using /home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/rapidocr/models/ch_PP-OCRv4_rec_mobile.onnx[0m
+Poster size: 36.0 x 48.0 inches
+2026-04-11 10:25:36,075 - root - WARNING - Invalid or missing `max_tokens` in `model_config_dict`. Defaulting to 999_999_999 tokens.
+Parsing token consumption: 33764 -> 1699
+Parser time: 323.22 seconds
+
+============================================================
+🏛️ SEARCHING FOR CONFERENCE LOGO
+============================================================
+📍 Conference: TPAMI
+🔍 Searching for logo...
+
+   🔍 Looking for logo: 'TPAMI' (category: conference)
+   📂 Searching in: conferences/ (100 logos)
+   ❌ No local match found (threshold: 60%)
+   🌐 Attempting to download from web...
+   🔎 Web search query: 'TPAMI logo'
+2026-04-11 10:27:16,578 - utils.logo_utils - WARNING - DuckDuckGo search failed: https://duckduckgo.com RuntimeError: error sending request for url (https://duckduckgo.com/?q=TPAMI+logo+official+transparent+PNG+SVG): operation timed out
+
+Caused by:
+    operation timed out
+   ❌ No logo found online for: TPAMI
+❌ Could not find/download logo for: TPAMI
+============================================================
+
+2026-04-11 10:27:16,628 - root - WARNING - Invalid or missing `max_tokens` in `model_config_dict`. Defaulting to 999_999_999 tokens.
+2026-04-11 10:38:26,547 - camel.models.model_manager - ERROR - Error processing with model: <camel.models.openai_compatible_model.OpenAICompatibleModel object at 0x7b6e247910f0>
+2026-04-11 10:38:26,548 - camel.agents.chat_agent - ERROR - An error occurred while running model MiniMax-M2.7, index: 0
+Traceback (most recent call last):
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpx/_transports/default.py", line 72, in map_httpcore_exceptions
+    yield
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpx/_transports/default.py", line 236, in handle_request
+    resp = self._pool.handle_request(req)
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpcore/_sync/connection_pool.py", line 256, in handle_request
+    raise exc from None
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpcore/_sync/connection_pool.py", line 236, in handle_request
+    response = connection.handle_request(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpcore/_sync/connection.py", line 103, in handle_request
+    return self._connection.handle_request(request)
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 136, in handle_request
+    raise exc
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 106, in handle_request
+    ) = self._receive_response_headers(**kwargs)
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 177, in _receive_response_headers
+    event = self._receive_event(timeout=timeout)
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpcore/_sync/http11.py", line 217, in _receive_event
+    data = self._network_stream.read(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpcore/_backends/sync.py", line 126, in read
+    with map_exceptions(exc_map):
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpcore/_exceptions.py", line 14, in map_exceptions
+    raise to_exc(exc) from exc
+httpcore.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_base_client.py", line 996, in _request
+    response = self._client.send(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpx/_client.py", line 926, in send
+    response = self._send_handling_auth(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpx/_client.py", line 954, in _send_handling_auth
+    response = self._send_handling_redirects(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpx/_client.py", line 991, in _send_handling_redirects
+    response = self._send_single_request(request)
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpx/_client.py", line 1027, in _send_single_request
+    response = transport.handle_request(request)
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpx/_transports/default.py", line 235, in handle_request
+    with map_httpcore_exceptions():
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/contextlib.py", line 153, in __exit__
+    self.gen.throw(typ, value, traceback)
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/httpx/_transports/default.py", line 89, in map_httpcore_exceptions
+    raise mapped_exc(message) from exc
+httpx.ReadTimeout: The read operation timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/victoria/Paper2Poster/camel/agents/chat_agent.py", line 1100, in _step_model_response
+    response = self.model_backend.run(openai_messages)
+  File "/home/victoria/Paper2Poster/camel/models/model_manager.py", line 211, in run
+    raise exc
+  File "/home/victoria/Paper2Poster/camel/models/model_manager.py", line 201, in run
+    response = self.current_model.run(messages)
+  File "/home/victoria/Paper2Poster/camel/models/openai_compatible_model.py", line 86, in run
+    response = self._client.chat.completions.create(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_utils/_utils.py", line 279, in wrapper
+    return func(*args, **kwargs)
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/resources/chat/completions.py", line 859, in create
+    return self._post(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_base_client.py", line 1283, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_base_client.py", line 960, in request
+    return self._request(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_base_client.py", line 1005, in _request
+    return self._retry_request(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_base_client.py", line 1098, in _retry_request
+    return self._request(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_base_client.py", line 1005, in _request
+    return self._retry_request(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_base_client.py", line 1098, in _retry_request
+    return self._request(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_base_client.py", line 1005, in _request
+    return self._retry_request(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_base_client.py", line 1098, in _retry_request
+    return self._request(
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/site-packages/openai/_base_client.py", line 1015, in _request
+    raise APITimeoutError(request=request) from err
+openai.APITimeoutError: Request timed out.
+Traceback (most recent call last):
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/runpy.py", line 196, in _run_module_as_main
+    return _run_code(code, main_globals, None,
+  File "/home/victoria/miniconda3/envs/poster_env/lib/python3.10/runpy.py", line 86, in _run_code
+    exec(code, run_globals)
+  File "/home/victoria/Paper2Poster/PosterAgent/new_pipeline.py", line 182, in <module>
+    input_token, output_token = filter_image_table(args, agent_config_t)
+  File "/home/victoria/Paper2Poster/PosterAgent/gen_outline_layout.py", line 299, in filter_image_table
+    response = filter_actor_agent.step(filter_prompt.render(**filter_jinja_args))
+  File "/home/victoria/Paper2Poster/camel/agents/chat_agent.py", line 613, in step
+    return self._handle_step(response_format, self.single_iteration)
+  File "/home/victoria/Paper2Poster/camel/agents/chat_agent.py", line 683, in _handle_step
+    ) = self._step_model_response(openai_messages, num_tokens)
+  File "/home/victoria/Paper2Poster/camel/agents/chat_agent.py", line 1111, in _step_model_response
+    raise ModelProcessingError(
+camel.models.model_manager.ModelProcessingError: Unable to process messages: none of the provided models run succesfully.

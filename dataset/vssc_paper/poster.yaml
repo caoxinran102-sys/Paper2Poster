@@ -1,0 +1,14 @@
+# vssc_paper poster overrides (reduce overlap/overflow risk)
+theme_config:
+  primary_color: "#4a148c"
+  secondary_color: "#9c27b0"
+  accent_color: "#ff4081"
+  background_color: "#ffffff"
+  font_family: "Arial, sans-serif"
+
+# Keys below are consumed by utils/config_utils.py
+poster_title_font_size: 30
+poster_author_font_size: 16
+section_title_font_size: 20
+main_text_font_size: 12
+section_title_vertical_align: top
